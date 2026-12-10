@@ -89,6 +89,14 @@ doesn't cover the question.
 3. **Inspectable.** Judges can open the exact store the app uses, read-only, with the CLI or Python.
 4. **Works offline.** Government offices and hostels have bad internet; Kagaz needs none.
 
+### Where the data lives
+
+The persistent store is the single file **`data/kagaz.rl`**, committed to this repo. It is built from
+`seed/kagaz_seed.json` by `python -m kagaz.seed` and then updated by the app (the planner writes the
+derived edges; "I have it now" writes `HOLDS`). "Reset demo" in the UI rebuilds it from the seed.
+Open it read-only with the CLI (`relate --database data/kagaz.rl --read-only`) or from Python
+(`relate.connect("data/kagaz.rl", read_only=True)`).
+
 **Three layers in one graph.**
 
 ```
@@ -166,6 +174,18 @@ Change the planning date with `KAGAZ_TODAY=2026-12-20 python app.py` to watch st
 * Browser build on Relate's WebAssembly target, so the whole app runs from a static page.
 * Reminders when a held paper is about to expire before a deadline.
 * Marathi and Hindi UI.
+
+## Tools and AI used
+
+* **Relate** (relate-db, single-file mode) for storage, Cypher queries and the MCP server.
+* **Python, Flask** for the planner and web API; **Cytoscape.js** for the graph view; **pytest** for tests.
+* **Optional LLM:** the Ask box can use Anthropic's Claude through the Anthropic API. Enter your own key
+  as `ANTHROPIC_API_KEY` in a `.env` file (copy `.env.example`); `KAGAZ_MODEL` picks the model. Without a
+  key the Ask box uses the built-in graph router, so everything else works with no keys.
+* **AI assistance:** Claude (Anthropic) was used as a coding assistant to help research, write and test
+  this project during the hackathon.
+* **Sample data:** scheme rules are modelled on public portals (MahaDBT, NSP, AICTE); see
+  `docs/DATA_CHECK.md`.
 
 ## License
 
