@@ -1,0 +1,1369 @@
+{
+ "_note": "Hand-made SAMPLE data modelled on public scholarship portals in Maharashtra, India. Deadlines, amounts and processing times are illustrative only. Always verify on the official portal named in each Source.",
+ "sources": [
+  {
+   "id": "src_mahadbt",
+   "title": "MahaDBT scholarship portal (Govt of Maharashtra)",
+   "url": "https://mahadbt.maharashtra.gov.in",
+   "note": "State scholarship and fee-reimbursement schemes. The portal showed no 2026-27 last date on 9 Dec 2026, so the 31 Jan 2027 deadlines here are a demo assumption."
+  },
+  {
+   "id": "src_nsp",
+   "title": "National Scholarship Portal (Govt of India)",
+   "url": "https://scholarships.gov.in",
+   "note": "Central schemes, including AICTE Pragati and Saksham. 2026-27 student applications open till 31 Dec 2026 (NSP scholarship list, checked 9 Dec 2026)."
+  },
+  {
+   "id": "src_aicte",
+   "title": "AICTE student development schemes",
+   "url": "https://www.aicte-india.org",
+   "note": "Pragati (girls) and Saksham (specially-abled) scholarships"
+  },
+  {
+   "id": "src_aaplesarkar",
+   "title": "Aaple Sarkar services portal (Govt of Maharashtra)",
+   "url": "https://aaplesarkar.mahaonline.gov.in",
+   "note": "Income, domicile, caste and non-creamy-layer certificates"
+  },
+  {
+   "id": "src_uidai",
+   "title": "UIDAI (Aadhaar)",
+   "url": "https://uidai.gov.in",
+   "note": "Aadhaar enrolment and bank seeding status"
+  },
+  {
+   "id": "src_barti",
+   "title": "BARTI caste validity (Maharashtra)",
+   "url": "https://barti.maharashtra.gov.in",
+   "note": "District caste certificate scrutiny committees"
+  },
+  {
+   "id": "src_udid",
+   "title": "Unique Disability ID portal",
+   "url": "https://www.swavlambancard.gov.in",
+   "note": "UDID card enrolment"
+  },
+  {
+   "id": "src_kagaz_sample",
+   "title": "Kagaz sample assumption",
+   "url": "",
+   "note": "Processing time or rule assumed for the demo. Not an official fact."
+  },
+  {
+   "id": "src_guide_ebc",
+   "title": "Rajarshi Shahu Maharaj scheme summary (Buddy4Study, checked 9 Dec 2026)",
+   "url": "https://www.buddy4study.com/article/rajarshi-chhatrapati-shahu-maharaj-scheme",
+   "note": "Third-party summary. Confirm on MahaDBT before relying on it."
+  },
+  {
+   "id": "src_guide_hostel",
+   "title": "Dr. Panjabrao Deshmukh hostel allowance summary (SarkariYojana, checked 9 Dec 2026)",
+   "url": "https://sarkariyojana.com/scheme/dr-panjabrao-deshmukh-hostel-maintenance-allowance/",
+   "note": "Third-party summary. Confirm on MahaDBT before relying on it."
+  }
+ ],
+ "offices": [
+  {
+   "id": "off_setu",
+   "name": "Aaple Sarkar Seva Kendra / Setu",
+   "kind": "government",
+   "note": "Apply online or at a kiosk; Tehsildar or SDO signs"
+  },
+  {
+   "id": "off_talathi",
+   "name": "Talathi office",
+   "kind": "government",
+   "note": "Village or ward revenue officer"
+  },
+  {
+   "id": "off_uidai",
+   "name": "Aadhaar Seva Kendra",
+   "kind": "government",
+   "note": "Aadhaar enrolment and update"
+  },
+  {
+   "id": "off_bank",
+   "name": "Your bank branch",
+   "kind": "bank",
+   "note": "Seed Aadhaar to the account for DBT"
+  },
+  {
+   "id": "off_college",
+   "name": "College office",
+   "kind": "college",
+   "note": "Bonafide, fee receipt, scheme verification"
+  },
+  {
+   "id": "off_school",
+   "name": "School office",
+   "kind": "school",
+   "note": "Leaving certificate copies"
+  },
+  {
+   "id": "off_ccvc",
+   "name": "District Caste Scrutiny Committee",
+   "kind": "government",
+   "note": "Caste validity, applied through the college"
+  },
+  {
+   "id": "off_hostel",
+   "name": "Hostel warden",
+   "kind": "college",
+   "note": "Hostel residence certificate"
+  },
+  {
+   "id": "off_hospital",
+   "name": "District civil hospital board",
+   "kind": "government",
+   "note": "Disability assessment"
+  },
+  {
+   "id": "off_notary",
+   "name": "Notary / stamp vendor",
+   "kind": "private",
+   "note": "Affidavits and self-declarations"
+  },
+  {
+   "id": "off_board",
+   "name": "State board / CET cell",
+   "kind": "government",
+   "note": "Marksheets and CAP allotment"
+  },
+  {
+   "id": "off_home",
+   "name": "Family / parent's employer",
+   "kind": "private",
+   "note": "Papers your family already keeps or can ask for"
+  }
+ ],
+ "documents": [
+  {
+   "id": "aadhaar",
+   "name": "Aadhaar card",
+   "office": "off_uidai",
+   "days": 30,
+   "validity_days": null,
+   "aliases": [
+    "aadhar",
+    "uid"
+   ],
+   "how": "Enrol with proof of identity and address",
+   "source": "src_uidai"
+  },
+  {
+   "id": "ration_card",
+   "name": "Ration card",
+   "office": "off_setu",
+   "days": 30,
+   "validity_days": null,
+   "aliases": [
+    "ration"
+   ],
+   "how": "Household card from the supply office",
+   "source": "src_kagaz_sample"
+  },
+  {
+   "id": "school_lc",
+   "name": "School leaving certificate",
+   "office": "off_school",
+   "days": 3,
+   "validity_days": null,
+   "aliases": [
+    "leaving certificate",
+    "lc",
+    "tc"
+   ],
+   "how": "Ask the school office for a certified copy",
+   "source": "src_kagaz_sample"
+  },
+  {
+   "id": "father_lc",
+   "name": "Father's leaving certificate (shows caste)",
+   "office": "off_school",
+   "days": 7,
+   "validity_days": null,
+   "aliases": [
+    "father lc",
+    "relative lc",
+    "caste proof"
+   ],
+   "how": "Certified copy from the parent's old school",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "id": "ssc_marksheet",
+   "name": "SSC (10th) marksheet",
+   "office": "off_board",
+   "days": 10,
+   "validity_days": null,
+   "aliases": [
+    "10th",
+    "ssc"
+   ],
+   "how": "Original from the board",
+   "source": "src_kagaz_sample"
+  },
+  {
+   "id": "hsc_marksheet",
+   "name": "HSC (12th) marksheet",
+   "office": "off_board",
+   "days": 10,
+   "validity_days": null,
+   "aliases": [
+    "12th",
+    "hsc"
+   ],
+   "how": "Original from the board",
+   "source": "src_kagaz_sample"
+  },
+  {
+   "id": "cap_allotment",
+   "name": "CAP allotment letter",
+   "office": "off_board",
+   "days": 2,
+   "validity_days": null,
+   "aliases": [
+    "cap",
+    "allotment"
+   ],
+   "how": "Download from the CET cell portal",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "self_declaration",
+   "name": "Self-declaration of income",
+   "office": "off_notary",
+   "days": 1,
+   "validity_days": 180,
+   "aliases": [
+    "affidavit",
+    "self declaration"
+   ],
+   "how": "Signed declaration on the prescribed format",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "id": "talathi_report",
+   "name": "Talathi income report",
+   "office": "off_talathi",
+   "days": 7,
+   "validity_days": 180,
+   "aliases": [
+    "talathi"
+   ],
+   "how": "Talathi verifies family income",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "id": "parent_itr",
+   "name": "Parent's ITR or Form 16",
+   "office": "off_home",
+   "days": 2,
+   "validity_days": 365,
+   "aliases": [
+    "itr",
+    "form 16",
+    "salary slip"
+   ],
+   "how": "From the parent's employer or tax filing",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "id": "domicile",
+   "name": "Domicile certificate",
+   "office": "off_setu",
+   "days": 15,
+   "validity_days": null,
+   "aliases": [
+    "domicile",
+    "nationality"
+   ],
+   "how": "Age, nationality and domicile certificate via Aaple Sarkar",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "id": "income_cert",
+   "name": "Income certificate",
+   "office": "off_setu",
+   "days": 15,
+   "validity_days": 365,
+   "aliases": [
+    "income",
+    "income certificate",
+    "tehsildar"
+   ],
+   "how": "Tehsildar income certificate for the current financial year",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "id": "caste_cert",
+   "name": "Caste certificate",
+   "office": "off_setu",
+   "days": 30,
+   "validity_days": null,
+   "aliases": [
+    "caste"
+   ],
+   "how": "Issued by the SDO via Aaple Sarkar",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "id": "ncl_cert",
+   "name": "Non-creamy layer certificate",
+   "office": "off_setu",
+   "days": 21,
+   "validity_days": 1095,
+   "aliases": [
+    "ncl",
+    "non creamy",
+    "non-creamy"
+   ],
+   "how": "SDO certificate; needs caste and income proof",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "id": "caste_validity",
+   "name": "Caste validity certificate",
+   "office": "off_ccvc",
+   "days": 90,
+   "validity_days": null,
+   "aliases": [
+    "validity",
+    "ccvc",
+    "caste validity"
+   ],
+   "how": "Applied through the college to the scrutiny committee",
+   "source": "src_barti"
+  },
+  {
+   "id": "bank_seeded",
+   "name": "Aadhaar-seeded bank account",
+   "office": "off_bank",
+   "days": 7,
+   "validity_days": null,
+   "aliases": [
+    "bank",
+    "dbt",
+    "seeding",
+    "bank account"
+   ],
+   "how": "Ask the branch to seed Aadhaar and enable DBT",
+   "source": "src_uidai"
+  },
+  {
+   "id": "college_bonafide",
+   "name": "Bonafide certificate",
+   "office": "off_college",
+   "days": 2,
+   "validity_days": 180,
+   "aliases": [
+    "bonafide"
+   ],
+   "how": "College office, current academic year",
+   "source": "src_kagaz_sample"
+  },
+  {
+   "id": "fee_receipt",
+   "name": "Fee receipt (this year)",
+   "office": "off_college",
+   "days": 1,
+   "validity_days": 365,
+   "aliases": [
+    "fee",
+    "fees",
+    "receipt"
+   ],
+   "how": "College accounts section",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "prev_marksheet",
+   "name": "Previous year college marksheet",
+   "office": "off_college",
+   "days": 5,
+   "validity_days": null,
+   "aliases": [
+    "previous marksheet",
+    "last year marks"
+   ],
+   "how": "From the university result",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "hostel_cert",
+   "name": "Hostel residence certificate",
+   "office": "off_hostel",
+   "days": 2,
+   "validity_days": 365,
+   "aliases": [
+    "hostel"
+   ],
+   "how": "Signed by the hostel warden",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "validity_affidavit",
+   "name": "Caste validity affidavit (Form 3)",
+   "office": "off_notary",
+   "days": 1,
+   "validity_days": 180,
+   "aliases": [
+    "form 3"
+   ],
+   "how": "Notarised affidavit for the scrutiny committee",
+   "source": "src_barti"
+  },
+  {
+   "id": "disability_cert",
+   "name": "Disability assessment certificate",
+   "office": "off_hospital",
+   "days": 30,
+   "validity_days": null,
+   "aliases": [
+    "disability certificate",
+    "medical board"
+   ],
+   "how": "Assessment by the district medical board",
+   "source": "src_udid"
+  },
+  {
+   "id": "udid_card",
+   "name": "UDID card",
+   "office": "off_hospital",
+   "days": 30,
+   "validity_days": null,
+   "aliases": [
+    "udid",
+    "disability id"
+   ],
+   "how": "Enrol on the UDID portal after assessment",
+   "source": "src_udid"
+  }
+ ],
+ "doc_needs": [
+  {
+   "doc": "bank_seeded",
+   "needs": "aadhaar",
+   "source": "src_uidai"
+  },
+  {
+   "doc": "domicile",
+   "needs": "aadhaar",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "domicile",
+   "needs": "school_lc",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "domicile",
+   "needs": "ration_card",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "income_cert",
+   "needs": "aadhaar",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "income_cert",
+   "needs": "ration_card",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "income_cert",
+   "needs": "talathi_report",
+   "group": "income_proof",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "income_cert",
+   "needs": "parent_itr",
+   "group": "income_proof",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "income_cert",
+   "needs": "self_declaration",
+   "group": "income_proof",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "talathi_report",
+   "needs": "ration_card",
+   "source": "src_kagaz_sample"
+  },
+  {
+   "doc": "caste_cert",
+   "needs": "aadhaar",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "caste_cert",
+   "needs": "school_lc",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "caste_cert",
+   "needs": "father_lc",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "caste_cert",
+   "needs": "domicile",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "ncl_cert",
+   "needs": "caste_cert",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "ncl_cert",
+   "needs": "income_cert",
+   "source": "src_aaplesarkar"
+  },
+  {
+   "doc": "caste_validity",
+   "needs": "caste_cert",
+   "source": "src_barti"
+  },
+  {
+   "doc": "caste_validity",
+   "needs": "father_lc",
+   "source": "src_barti"
+  },
+  {
+   "doc": "caste_validity",
+   "needs": "college_bonafide",
+   "source": "src_barti"
+  },
+  {
+   "doc": "caste_validity",
+   "needs": "validity_affidavit",
+   "source": "src_barti"
+  },
+  {
+   "doc": "udid_card",
+   "needs": "disability_cert",
+   "source": "src_udid"
+  },
+  {
+   "doc": "udid_card",
+   "needs": "aadhaar",
+   "source": "src_udid"
+  },
+  {
+   "doc": "disability_cert",
+   "needs": "aadhaar",
+   "source": "src_udid"
+  }
+ ],
+ "schemes": [
+  {
+   "id": "sc_postmatric",
+   "name": "Post-Matric Scholarship for SC students",
+   "provider": "Social Justice Dept, Maharashtra (MahaDBT)",
+   "deadline": "2027-01-31",
+   "benefit": "Tuition and exam fees plus a maintenance allowance",
+   "source": "src_mahadbt",
+   "aliases": [
+    "sc scholarship",
+    "post-matric sc",
+    "post matric sc",
+    "sc post"
+   ]
+  },
+  {
+   "id": "obc_postmatric",
+   "name": "OBC / VJNT / SBC Tuition & Exam Fee Scholarship",
+   "provider": "OBC Bahujan Welfare Dept, Maharashtra (MahaDBT)",
+   "deadline": "2027-01-31",
+   "benefit": "Tuition and exam fee reimbursement",
+   "source": "src_mahadbt",
+   "aliases": [
+    "obc",
+    "vjnt",
+    "sbc",
+    "obc scholarship"
+   ]
+  },
+  {
+   "id": "ebc_shahu",
+   "name": "Rajarshi Shahu Maharaj Fee Reimbursement (EBC)",
+   "provider": "Higher & Technical Education Dept, Maharashtra (MahaDBT)",
+   "deadline": "2027-01-31",
+   "benefit": "Tuition fee reimbursement: 50% or more for boys on professional courses, 100% for girls",
+   "source": "src_mahadbt",
+   "aliases": [
+    "ebc",
+    "shahu",
+    "rajarshi",
+    "fee reimbursement"
+   ]
+  },
+  {
+   "id": "hostel_pdeshmukh",
+   "name": "Dr. Panjabrao Deshmukh Hostel Maintenance Allowance",
+   "provider": "Higher & Technical Education Dept, Maharashtra (MahaDBT)",
+   "deadline": "2027-01-31",
+   "benefit": "Yearly hostel allowance: Rs 8,000 to 10,000, or Rs 20,000 to 30,000 for children of registered labourers or marginal landholders",
+   "source": "src_mahadbt",
+   "aliases": [
+    "hostel allowance",
+    "panjabrao",
+    "deshmukh",
+    "maintenance allowance"
+   ]
+  },
+  {
+   "id": "central_sector",
+   "name": "Central Sector Scholarship for College Students",
+   "provider": "Dept of Higher Education, Govt of India (NSP)",
+   "deadline": "2026-12-31",
+   "benefit": "Yearly scholarship for top HSC scorers",
+   "source": "src_nsp",
+   "aliases": [
+    "central sector",
+    "css",
+    "nsp central"
+   ]
+  },
+  {
+   "id": "aicte_pragati",
+   "name": "AICTE Pragati Scholarship for Girls",
+   "provider": "AICTE (NSP)",
+   "deadline": "2026-12-31",
+   "benefit": "Yearly grant for girls in technical degrees",
+   "source": "src_aicte",
+   "aliases": [
+    "pragati",
+    "girls scholarship"
+   ]
+  },
+  {
+   "id": "aicte_saksham",
+   "name": "AICTE Saksham Scholarship (specially-abled)",
+   "provider": "AICTE (NSP)",
+   "deadline": "2026-12-31",
+   "benefit": "Yearly grant for specially-abled students in technical degrees",
+   "source": "src_aicte",
+   "aliases": [
+    "saksham",
+    "disability scholarship",
+    "specially-abled"
+   ]
+  }
+ ],
+ "criteria": [
+  {
+   "id": "c_sc_cat",
+   "scheme": "sc_postmatric",
+   "field": "category",
+   "op": "in",
+   "value": [
+    "SC"
+   ],
+   "text": "Student belongs to a Scheduled Caste",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "c_sc_inc",
+   "scheme": "sc_postmatric",
+   "field": "family_income",
+   "op": "lte",
+   "value": 250000,
+   "text": "Family income up to Rs 2.5 lakh a year",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "c_sc_dom",
+   "scheme": "sc_postmatric",
+   "field": "domicile_state",
+   "op": "eq",
+   "value": "Maharashtra",
+   "text": "Domiciled in Maharashtra",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "c_obc_cat",
+   "scheme": "obc_postmatric",
+   "field": "category",
+   "op": "in",
+   "value": [
+    "OBC",
+    "VJNT",
+    "SBC"
+   ],
+   "text": "Student is OBC, VJNT or SBC",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "c_obc_inc",
+   "scheme": "obc_postmatric",
+   "field": "family_income",
+   "op": "lte",
+   "value": 800000,
+   "text": "Family income up to Rs 8 lakh a year",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "c_obc_dom",
+   "scheme": "obc_postmatric",
+   "field": "domicile_state",
+   "op": "eq",
+   "value": "Maharashtra",
+   "text": "Domiciled in Maharashtra",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "c_obc_cap",
+   "scheme": "obc_postmatric",
+   "field": "admission_mode",
+   "op": "eq",
+   "value": "CAP",
+   "text": "Admitted through the CAP process",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "c_ebc_cat",
+   "scheme": "ebc_shahu",
+   "field": "category",
+   "op": "in",
+   "value": [
+    "OPEN",
+    "EWS",
+    "SEBC"
+   ],
+   "text": "Open (EBC/EWS) or SEBC category student",
+   "source": "src_guide_ebc"
+  },
+  {
+   "id": "c_ebc_inc",
+   "scheme": "ebc_shahu",
+   "field": "family_income",
+   "op": "lte",
+   "value": 800000,
+   "text": "Family income up to Rs 8 lakh a year",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "c_ebc_cap",
+   "scheme": "ebc_shahu",
+   "field": "admission_mode",
+   "op": "eq",
+   "value": "CAP",
+   "text": "Admitted through the CAP process",
+   "source": "src_mahadbt"
+  },
+  {
+   "id": "c_hd_inc",
+   "scheme": "hostel_pdeshmukh",
+   "field": "family_income",
+   "op": "lte",
+   "value": 800000,
+   "text": "Family income up to Rs 8 lakh a year (children of registered labourers or marginal landholders qualify at any income)",
+   "source": "src_guide_hostel"
+  },
+  {
+   "id": "c_hd_cat",
+   "scheme": "hostel_pdeshmukh",
+   "field": "category",
+   "op": "in",
+   "value": [
+    "OPEN",
+    "EWS",
+    "SEBC"
+   ],
+   "text": "Open (EBC/EWS) or SEBC category student",
+   "source": "src_guide_hostel"
+  },
+  {
+   "id": "c_hd_cap",
+   "scheme": "hostel_pdeshmukh",
+   "field": "admission_mode",
+   "op": "eq",
+   "value": "CAP",
+   "text": "Admitted through the CAP process to a professional course",
+   "source": "src_guide_hostel"
+  },
+  {
+   "id": "c_hd_dom",
+   "scheme": "hostel_pdeshmukh",
+   "field": "domicile_state",
+   "op": "eq",
+   "value": "Maharashtra",
+   "text": "Domiciled in Maharashtra",
+   "source": "src_guide_hostel"
+  },
+  {
+   "id": "c_hd_hostel",
+   "scheme": "hostel_pdeshmukh",
+   "field": "in_hostel",
+   "op": "eq",
+   "value": true,
+   "text": "Lives in a hostel or rented room away from home",
+   "source": "src_guide_hostel"
+  },
+  {
+   "id": "c_cs_hsc",
+   "scheme": "central_sector",
+   "field": "hsc_percentile",
+   "op": "gte",
+   "value": 80,
+   "text": "Above the 80th percentile in the HSC board exam",
+   "source": "src_nsp"
+  },
+  {
+   "id": "c_cs_inc",
+   "scheme": "central_sector",
+   "field": "family_income",
+   "op": "lte",
+   "value": 450000,
+   "text": "Family income up to Rs 4.5 lakh a year",
+   "source": "src_nsp"
+  },
+  {
+   "id": "c_pr_gender",
+   "scheme": "aicte_pragati",
+   "field": "gender",
+   "op": "eq",
+   "value": "F",
+   "text": "Open to girl students",
+   "source": "src_aicte"
+  },
+  {
+   "id": "c_pr_inc",
+   "scheme": "aicte_pragati",
+   "field": "family_income",
+   "op": "lte",
+   "value": 800000,
+   "text": "Family income up to Rs 8 lakh a year",
+   "source": "src_aicte"
+  },
+  {
+   "id": "c_pr_year",
+   "scheme": "aicte_pragati",
+   "field": "year",
+   "op": "lte",
+   "value": 2,
+   "text": "Applies in the first or second year of the degree",
+   "source": "src_aicte"
+  },
+  {
+   "id": "c_sk_dis",
+   "scheme": "aicte_saksham",
+   "field": "disability_pct",
+   "op": "gte",
+   "value": 40,
+   "text": "Disability of 40% or more",
+   "source": "src_aicte"
+  },
+  {
+   "id": "c_sk_inc",
+   "scheme": "aicte_saksham",
+   "field": "family_income",
+   "op": "lte",
+   "value": 800000,
+   "text": "Family income up to Rs 8 lakh a year",
+   "source": "src_aicte"
+  }
+ ],
+ "scheme_requires": [
+  {
+   "scheme": "sc_postmatric",
+   "doc": "aadhaar",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "sc_postmatric",
+   "doc": "bank_seeded",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "sc_postmatric",
+   "doc": "income_cert",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "sc_postmatric",
+   "doc": "caste_cert",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "sc_postmatric",
+   "doc": "caste_validity",
+   "accepts_receipt": true,
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "sc_postmatric",
+   "doc": "domicile",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "sc_postmatric",
+   "doc": "ssc_marksheet",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "sc_postmatric",
+   "doc": "hsc_marksheet",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "sc_postmatric",
+   "doc": "cap_allotment",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "sc_postmatric",
+   "doc": "fee_receipt",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "aadhaar",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "bank_seeded",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "income_cert",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "caste_cert",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "ncl_cert",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "caste_validity",
+   "accepts_receipt": true,
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "domicile",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "cap_allotment",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "fee_receipt",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "obc_postmatric",
+   "doc": "prev_marksheet",
+   "when": {
+    "field": "year",
+    "op": "gte",
+    "value": 2
+   },
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "ebc_shahu",
+   "doc": "aadhaar",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "ebc_shahu",
+   "doc": "bank_seeded",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "ebc_shahu",
+   "doc": "income_cert",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "ebc_shahu",
+   "doc": "domicile",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "ebc_shahu",
+   "doc": "cap_allotment",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "ebc_shahu",
+   "doc": "fee_receipt",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "ebc_shahu",
+   "doc": "hsc_marksheet",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "ebc_shahu",
+   "doc": "prev_marksheet",
+   "when": {
+    "field": "year",
+    "op": "gte",
+    "value": 2
+   },
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "hostel_pdeshmukh",
+   "doc": "aadhaar",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "hostel_pdeshmukh",
+   "doc": "bank_seeded",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "hostel_pdeshmukh",
+   "doc": "income_cert",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "hostel_pdeshmukh",
+   "doc": "domicile",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "hostel_pdeshmukh",
+   "doc": "hostel_cert",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "hostel_pdeshmukh",
+   "doc": "cap_allotment",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "hostel_pdeshmukh",
+   "doc": "fee_receipt",
+   "source": "src_mahadbt"
+  },
+  {
+   "scheme": "central_sector",
+   "doc": "aadhaar",
+   "source": "src_nsp"
+  },
+  {
+   "scheme": "central_sector",
+   "doc": "bank_seeded",
+   "source": "src_nsp"
+  },
+  {
+   "scheme": "central_sector",
+   "doc": "income_cert",
+   "source": "src_nsp"
+  },
+  {
+   "scheme": "central_sector",
+   "doc": "hsc_marksheet",
+   "source": "src_nsp"
+  },
+  {
+   "scheme": "central_sector",
+   "doc": "college_bonafide",
+   "source": "src_nsp"
+  },
+  {
+   "scheme": "central_sector",
+   "doc": "caste_cert",
+   "when": {
+    "field": "category",
+    "op": "in",
+    "value": [
+     "SC",
+     "ST",
+     "OBC",
+     "VJNT",
+     "SBC"
+    ]
+   },
+   "source": "src_nsp"
+  },
+  {
+   "scheme": "aicte_pragati",
+   "doc": "aadhaar",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_pragati",
+   "doc": "bank_seeded",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_pragati",
+   "doc": "income_cert",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_pragati",
+   "doc": "hsc_marksheet",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_pragati",
+   "doc": "cap_allotment",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_pragati",
+   "doc": "fee_receipt",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_pragati",
+   "doc": "college_bonafide",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_pragati",
+   "doc": "caste_cert",
+   "when": {
+    "field": "category",
+    "op": "in",
+    "value": [
+     "SC",
+     "ST",
+     "OBC",
+     "VJNT",
+     "SBC"
+    ]
+   },
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_saksham",
+   "doc": "aadhaar",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_saksham",
+   "doc": "bank_seeded",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_saksham",
+   "doc": "income_cert",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_saksham",
+   "doc": "udid_card",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_saksham",
+   "doc": "hsc_marksheet",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_saksham",
+   "doc": "cap_allotment",
+   "source": "src_aicte"
+  },
+  {
+   "scheme": "aicte_saksham",
+   "doc": "fee_receipt",
+   "source": "src_aicte"
+  }
+ ],
+ "students": [
+  {
+   "id": "priya",
+   "name": "Priya Jadhav",
+   "gender": "F",
+   "category": "OBC",
+   "family_income": 320000,
+   "hsc_percentile": 86,
+   "disability_pct": 0,
+   "domicile_state": "Maharashtra",
+   "admission_mode": "CAP",
+   "in_hostel": true,
+   "parent_occupation": "marginal_farmer",
+   "year": 2,
+   "course": "B.Tech AI & DS",
+   "college": "Pune engineering college",
+   "holds": [
+    {
+     "doc": "aadhaar",
+     "issued_on": "2016-04-12"
+    },
+    {
+     "doc": "ration_card",
+     "issued_on": "2012-08-01"
+    },
+    {
+     "doc": "ssc_marksheet",
+     "issued_on": "2022-06-17"
+    },
+    {
+     "doc": "hsc_marksheet",
+     "issued_on": "2024-05-21"
+    },
+    {
+     "doc": "school_lc",
+     "issued_on": "2022-06-30"
+    },
+    {
+     "doc": "father_lc",
+     "issued_on": "2024-07-10"
+    },
+    {
+     "doc": "cap_allotment",
+     "issued_on": "2024-08-20"
+    },
+    {
+     "doc": "prev_marksheet",
+     "issued_on": "2025-07-02"
+    },
+    {
+     "doc": "domicile",
+     "issued_on": "2024-07-25"
+    },
+    {
+     "doc": "caste_cert",
+     "issued_on": "2024-08-02"
+    },
+    {
+     "doc": "income_cert",
+     "issued_on": "2025-07-01",
+     "expires_on": "2026-03-31"
+    },
+    {
+     "doc": "self_declaration",
+     "issued_on": "2025-06-20",
+     "expires_on": "2025-12-17"
+    }
+   ]
+  },
+  {
+   "id": "rahul",
+   "name": "Rahul Kamble",
+   "gender": "M",
+   "category": "SC",
+   "family_income": 190000,
+   "hsc_percentile": 72,
+   "disability_pct": 0,
+   "domicile_state": "Maharashtra",
+   "admission_mode": "CAP",
+   "in_hostel": false,
+   "parent_occupation": "daily_wage",
+   "year": 1,
+   "course": "B.E. Mechanical",
+   "college": "Nashik engineering college",
+   "holds": [
+    {
+     "doc": "aadhaar",
+     "issued_on": "2015-02-10"
+    },
+    {
+     "doc": "ration_card",
+     "issued_on": "2010-11-05"
+    },
+    {
+     "doc": "ssc_marksheet",
+     "issued_on": "2023-06-02"
+    },
+    {
+     "doc": "hsc_marksheet",
+     "issued_on": "2025-05-21"
+    },
+    {
+     "doc": "school_lc",
+     "issued_on": "2025-06-15"
+    },
+    {
+     "doc": "cap_allotment",
+     "issued_on": "2025-09-10"
+    }
+   ]
+  },
+  {
+   "id": "aisha",
+   "name": "Aisha Shaikh",
+   "gender": "F",
+   "category": "OPEN",
+   "family_income": 650000,
+   "hsc_percentile": 91,
+   "disability_pct": 45,
+   "domicile_state": "Maharashtra",
+   "admission_mode": "CAP",
+   "in_hostel": true,
+   "parent_occupation": "salaried",
+   "year": 3,
+   "course": "B.Tech Computer Engg",
+   "college": "Mumbai engineering college",
+   "holds": [
+    {
+     "doc": "aadhaar",
+     "issued_on": "2014-09-01"
+    },
+    {
+     "doc": "ration_card",
+     "issued_on": "2011-03-03"
+    },
+    {
+     "doc": "ssc_marksheet",
+     "issued_on": "2021-06-10"
+    },
+    {
+     "doc": "hsc_marksheet",
+     "issued_on": "2023-05-25"
+    },
+    {
+     "doc": "school_lc",
+     "issued_on": "2021-06-20"
+    },
+    {
+     "doc": "cap_allotment",
+     "issued_on": "2023-08-30"
+    },
+    {
+     "doc": "prev_marksheet",
+     "issued_on": "2026-06-30"
+    },
+    {
+     "doc": "domicile",
+     "issued_on": "2023-07-11"
+    },
+    {
+     "doc": "bank_seeded",
+     "issued_on": "2023-09-01"
+    },
+    {
+     "doc": "parent_itr",
+     "issued_on": "2026-07-31"
+    },
+    {
+     "doc": "income_cert",
+     "issued_on": "2026-08-14",
+     "expires_on": "2027-03-31"
+    },
+    {
+     "doc": "fee_receipt",
+     "issued_on": "2026-08-01",
+     "expires_on": "2027-07-31"
+    }
+   ]
+  }
+ ]
+}

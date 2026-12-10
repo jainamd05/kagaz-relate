@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "kagaz": {
+      "command": "python",
+      "args": ["-m", "kagaz.mcp_server"]
+    },
+    "relate": {
+      "command": "relate",
+      "args": ["serve", "--mcp", "stdio", "--database", "./data/kagaz.rl", "--read-only"]
+    }
+  }
+}

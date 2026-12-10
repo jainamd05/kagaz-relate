@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kagaz · the paperwork graph for scholarships</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <script src="/static/cytoscape.min.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="stamp">कागज़</span>
+      <div>
+        <h1>Kagaz</h1>
+        <p class="tag">Every scholarship form, traced back to the paper you need first.</p>
+      </div>
+    </div>
+    <div class="controls">
+      <label>Student
+        <select id="student"></select>
+      </label>
+      <span class="chip" id="today" title="Planning date (KAGAZ_TODAY)"></span>
+      <span class="chip store" id="store" title="Relate single-file store"></span>
+      <button id="reset" class="ghost" title="Rebuild data/kagaz.rl from seed/">Reset demo</button>
+    </div>
+  </header>
+
+  <section id="headline" class="headline"></section>
+
+  <main class="grid">
+    <section class="col schemes">
+      <h2>Schemes <small>deadline · status</small></h2>
+      <div id="schemeList"></div>
+    </section>
+
+    <section class="col center">
+      <div class="graphCard">
+        <div class="graphHead">
+          <h2>Your paperwork graph</h2>
+          <div class="legend">
+            <span><i class="dot have"></i>have</span>
+            <span><i class="dot todo"></i>to get</span>
+            <span><i class="dot expired"></i>expired</span>
+            <span><i class="dot receipt"></i>receipt is enough</span>
+            <span><i class="dot alt"></i>alternative</span>
+            <span><i class="line crit"></i>critical chain</span>
+          </div>
+        </div>
+        <div id="cy"></div>
+        <p class="hint">Click a document to see why you need it and what depends on it.</p>
+      </div>
+      <div class="twoUp">
+        <div class="card">
+          <h3>Get these first</h3>
+          <ol id="toGet" class="list"></ol>
+        </div>
+        <div class="card">
+          <h3>Trips you can make today</h3>
+          <div id="trips"></div>
+        </div>
+      </div>
+      <div class="twoUp">
+        <div class="card">
+          <h3>One paper, many schemes</h3>
+          <ul id="reuse" class="list small"></ul>
+        </div>
+        <div class="card">
+          <h3>Expired or expiring soon</h3>
+          <ul id="expiring" class="list small"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="col side">
+      <div class="card detail" id="detail">
+        <h3>Details</h3>
+        <p class="muted">Pick a document or a scheme in the graph.</p>
+      </div>
+      <div class="card ask">
+        <h3>Ask Kagaz <small id="mode"></small></h3>
+        <div id="chat"></div>
+        <form id="askForm">
+          <input id="q" placeholder="What should I do first?" autocomplete="off" />
+          <button>Ask</button>
+        </form>
+        <div class="suggest" id="suggest"></div>
+      </div>
+      <details class="card cypher">
+        <summary>Cypher behind this page</summary>
+        <div id="queries"></div>
+      </details>
+    </section>
+  </main>
+
+  <footer>
+    Sample data modelled on public Maharashtra and central scholarship portals. Deadlines and processing
+    times are illustrative. Always check the official portal before you apply. Runs fully offline on
+    <a href="https://relatedb.ai" target="_blank" rel="noopener">Relate by Neo4j</a>, an embedded graph database.
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>
